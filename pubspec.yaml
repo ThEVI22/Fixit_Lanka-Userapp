@@ -1,0 +1,45 @@
+name: fixit_lanka
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.20.2
+  shared_preferences: ^2.2.0
+
+  # ----- Firebase (WORKING VERSIONS USED BEFORE) -----
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+
+  # ----- UI -----
+  google_fonts: ^6.2.1
+
+  # ----- Location -----
+  geolocator: ^11.0.0
+
+  # ----- Media -----
+  image_picker: ^1.1.2
+
+  # ----- Networking -----
+  http: ^1.2.0
+
+  
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/welcome.png
+    - assets/images/gg.png
+    - assets/images/signup_illustration.png
